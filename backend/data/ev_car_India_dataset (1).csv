@@ -1,0 +1,11 @@
+model_id,brand,model_name,battery_capacity_kwh,range_km,max_charge_power_kw,connector_type,starting_price_lakh
+car-001,Tata Motors,Tata Nexon EV Max,40.5,453,60,CCS2,14.49
+car-002,Tata Motors,Tata Tiago EV Long Range,24.0,315,22,CCS2,8.99
+car-003,Mahindra,Mahindra XUV400 EL,39.4,456,50,CCS2,15.49
+car-004,MG Motor,MG ZS EV Excite,50.3,461,150,CCS2,18.98
+car-005,Hyundai,Hyundai Ioniq 5,72.6,631,350,CCS2,46.05
+car-006,BYD,BYD Atto 3 Superior,60.48,521,80,CCS2,33.99
+car-007,Kia,Kia EV6 GT-Line,77.4,708,350,CCS2,60.95
+car-008,Tata Motors,Tata Punch EV Empowered,35.0,421,50,CCS2,10.99
+car-009,MG Motor,MG Comet EV,17.3,230,3.3,Type 2,6.99
+car-100,BMW,BMW i4 eDrive40,83.9,590,205,CCS2,72.50

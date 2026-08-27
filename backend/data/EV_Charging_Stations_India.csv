@@ -1,0 +1,101 @@
+station_id,station_name,state,city,address,latitude,longitude,charger_type
+1,Neelkanth Star DC Charging Station,Haryana,Gurugram,"Neelkanth Star Karnal, NH 44, Gharunda, Kutail, Haryana 132114",29.6019,76.9803,12.0
+2,Galleria DC Charging Station,Haryana,Gurugram,"DLF Phase IV, Sector 28, Gurugram, Haryana 122022",28.4673,77.0818,12.0
+3,Highway Xpress (Jaipur-Delhi) DC charging station,Rajasthan,Behror,"Jaipur to Delhi Road, Behror Midway, Behror, Rajasthan 301701",27.8751,76.276,12.0
+4,Food Carnival DC Charging Station,Uttar Pradesh,Khatauli,"Fun and Food Carnival, NH 58, Khatauli Bypass, Bhainsi, Uttar Pradesh 251201",29.3105,77.7218,12.0
+5,Food Carnival AC Charging Station,Uttar Pradesh,Khatauli,"NH 58, Khatauli Bypass, Bhainsi, Uttar Pradesh 251201",29.3105,77.7218,12.0
+6,Krishna Hansraj Hotel Una DC charging station,Himachal Pradesh,Una,"Old Hoshiarpur Rd, Una, Himachal Pradesh 174303",31.4668,76.2568,12.0
+7,SG Jabli DC Charging Station,Himachal Pradesh,Kasauli,"VPO - Jabli, NH-22, Teh, Kasauli, Himachal Pradesh",30.879,76.9948,12.0
+8,SG Jabli AC Charging Station,Himachal Pradesh,Kasauli,"VPO - Jabli, NH-22, Teh, Kasauli, Himachal Pradesh",30.879,76.9948,12.0
+9,SG Karnal DC Charging Station,Haryana,Karnal,"131 km Milestone, G. T, GT Karnal Rd, near Karna Lake, Karnal, Haryana 132001",29.7379,76.9756,12.0
+10,SG Karnal AC Charging Station,Haryana,Karnal,"131 km Milestone, G. T, GT Karnal Rd, near Karna Lake, Karnal, Haryana 132001",29.7379,76.9756,12.0
+11,Neelkanth Star AC charging station,Haryana,karnal,"Neelkanth Star Karnal, NH 44, Gharunda, Kutail, Haryana 132114",29.6019,76.9803,12.0
+12,Deep Brothers IOCL AC Charging Station,Haryana,Darbaripur,"Deep Brothers, Palra Road, Darbaripur",28.3861,77.0063,12.0
+13,Synergy Solutions AC Charging Station 2,Maharashtra,Pune,"Synergy Solutions, Shop No 9 , Modak Prasad, 410, Narayan Peth,Pune",18.538,73.8485,12.0
+14,IOCL Rajokri Station,Delhi,New Delhi,"NH 8 Exit 4, Samalka, New Delhi, Delhi 110037",28.5248,77.101,12.0
+15,VEEV A2B Kallar,Tamil Nadu,Mettupalayam,"A2B, Kallar Road, Mettupalayam, Tamil Nadu",11.3217,76.9163,12.0
+16,VEEV Sathya Nursery,Tamil Nadu,Mettupalayam,"Kallar, Mettupalayam, Tamil Nadu",11.33,76.9027,12.0
+17,IOCL Nehru Nagar Station,Delhi,New Delhi,"10-C, Nehru Nagar, Ring Rd, near Lajpat Nagar, New Delhi, Delhi 110065",28.5682,77.2531,12.0
+18,IOCL Mathura Road,Delhi,New Delhi,"No A12, Mathura Rd, near Telephone Exchange, Friends Colony East, New Delhi, Delhi 110025",28.566,77.2664,12.0
+19,IOCL Chahar AC Charging Station,Haryana,Gurugram,"Basai Rd, Vikas Nagar, Sector 9, Gurugram, Haryana 122018",28.456,77.001,12.0
+20,Kothari Enterprises AC1,Maharashtra,Khopoli,"Kothari Brothers, Laxminagar, Khopoli, Maharashtra 410203",18.7876,73.3475,12.0
+21,Windlass River Valley AC Charging Station,Uttarakhand,Dehradun,"Windlass River Valley, Harrawala/Kuanwala, Haridwar Road, NH-72, Dehradun, Uttarakhand 248005",30.2482,78.0961,12.0
+22,Mindra Polar International AC Station,Gujarat,Ahmedabad,"Rahul Tower, 4,Vraj Vihar -6 B/H, Prernatirth Derasar Rd, Satellite, Ahmedabad, Gujarat 380015",23.0158,72.5178,12.0
+23,Lonavla Wax Museum DC Charging Station,Maharashtra,Lonavla,"69/1 near Lonavla College, opp. neeta volvo, Valvan, Lonavla, Maharashtra 410403 M-9766666469",18.763,73.4252,12.0
+24,Heritage City AC Charging Station,Haryana,Gurugram,"Heritage City 581-600 Flats, Heritage City, Sector 25, Gurugram, Haryana 122022",28.4823,77.0766,12.0
+25,Hotel Fairmont Jaipur AC Station,Rajasthan,Kukas,"Hotel Fairmont Jaipur, Riico, 2, Jaipur Engineering College Rd, Kukas, Rajasthan 302028",27.0307,75.8899,12.0
+26,The Westin Pushkar AC Charger,Rajasthan,Pushkar,"The Westin Pushkar Resort & Spa, Khasra No. 1242 1243, 1196/1726, Village Surajkund, Motisar Rd, Pushkar, Rajasthan 305022",26.4547,74.5046,12.0
+27,WeWork Circle Demo,Haryana,Gurugram,"4th Floor, The Galaxy Hotel, Behind 32nd Milestone Off NH 8, Sector 15, Gurugram, Haryana 122001",28.4632,77.049,12.0
+28,Karma Lakelands AC Charger,Haryana,Gurugram,"Karma Lakeland, NH-8, Sector 80, Gurugram, Haryana 122002",28.3639,76.9607,12.0
+29,Statiq RnD Centre AC Charging Station,Haryana,Gurgaon,"Statiq RnD Centre, Plot 80A, Phase V, Udyog Vihar, Sector 19, Gurugram, Haryana 122017",28.4997,77.0839,12.0
+30,JMD Gardens,Haryana,Gurugram,"Unnamed Road, Sector 33, Gurugram, Haryana 122018",28.4336,77.0349,12.0
+31,Mindra Crispy Culture AC Charging Station,Gujarat,Ahmedabad,"Narayan Nagar Society, Narayan Nagar, Ahmedabad, Gujarat 380007",22.9989,72.5594,12.0
+32,IOCL Dhaula Kuan Charging Station,Delhi,New Delhi,"Ring Rd, opposite Gurudwara, Smriti Vatika, North West Moti Bagh, New Delhi, Delhi 110021",28.5874,77.1713,12.0
+33,Tellus Power DC Charging Station,Maharashtra,Pune,"AH47, Maharashtra 415406",17.0749,74.2227,12.0
+34,RSTV Charging Hub Meerut,Uttar Pradesh,Meerut,"Meerut, Uttar Pradesh 250001",28.9955,77.7057,12.0
+35,Synergy Solutions AC Charging Station 1,Maharashtra,Pune,"office 9. Modak Prasad ,Oppo Rastrabhasha Bhavan",18.5145,73.8489,12.0
+36,Inspacco Circle Station,Maharashtra,Pune,"Shreenath Society, Veerbhadra Nagar, Baner, Pune, Maharashtra 411045",18.5619,73.7718,12.0
+37,Circle Test Station Goa,Goa,Pune,"Isidorio Baptista Rd, Pajifond, Margao, Goa 403601",15.2735,73.959,12.0
+38,Mindra D S Fasteners Charging Station,Gujarat,Pune,"National Highway 27 (8B), Opp. 80 ft. Road End, Opp. K.S. Diesels, Rajkot-360 003, Gujarat, India",22.473,70.895,12.0
+39,HP Mira Bhayandar DC Charging Station,Maharashtra,Mira Bhayandar,"NH-8, Mashachapada, Mira Road, Mira Bhayandar, Maharashtra",19.2747,72.8856,12.0
+40,HP Pitam Pura DC Charging Station,Delhi,New Delhi,"HP PETROL PUMP - AUTO CARE CENTRE PITAM PURA, Pitampura, Delhi, India",28.6962,77.155,12.0
+41,HPCL Yapral DC Charging Station,Telangana,Secunderabad,"Hindustan Petroleum Corporation Limited, Jai Jawahar Nagar, Yapral, Secunderabad, Telangana, India",17.502,78.539,12.0
+42,HP Super Service DC Charging Station,Maharashtra,Mumbai,"157, Jeevan Bima Marg, Backbay Reclamation, Churchgate, Mumbai, Maharashtra 400020, India",18.9285,72.8255,12.0
+43,Vrundavan Garden DC Charging Station Nashik,Maharashtra,Dindori,"Vrundavan Garden, Nashik Dindori Road,Near Shiv Shakti Bharat Petrol pump,Rantale, Dindori, Maharashtra 422202",20.1704,73.8273,12.0
+44,Ganpati Petro DC Charging Station Hisar,Haryana,Sangli,"Ganpati Petro, Indian Oil Corporation, Opp. Vidut Nagar, Delhi Road, Industrial Area, Hisar, Haryana 125011",29.1332,75.7535,12.0
+45,Ganpati Petro AC Charging Station Hisar,Haryana,Sangli,"Ganpati Petro, Indian Oil Corporation, Opp. Vidut Nagar, Delhi Road, Industrial Area, Hisar, Haryana 125011",29.1332,75.7535,12.0
+46,Ashnni Pilot Circle Station,Maharashtra,Sangli,"Gangaprasad, parshwanath colony, kuthe mala, dhamni road, Sangli, Maharashtra, 416416",16.8433,74.5859,12.0
+47,AMC AC Charging Station,Maharashtra,Marunji,"Phase 1, Hinjewadi Rajiv Gandhi Infotech Park, Hinjawadi, Pimpri-Chinchwad, Maharashtra 411057",18.5808,73.7399,12.0
+48,RSTV Saharanpur AC Charging Station,Uttar Pradesh,Saharanpur,"Nanak Puram Colony, Pushpanjali Vihar, Numaish Camp, Saharanpur, Uttar Pradesh 247001",29.977,77.5753,12.0
+49,Mindra EV Charger Shott,Gujarat,Shela,"Shott, Sindhu Bhavan Marg, Opposite Saket-3, Next to SANKALP SQUARE, PRL Colony, Thaltej, Ahmedabad, Gujarat 380059",23.0436,72.4825,12.0
+50,Highway King Behror Delhi Side DC Charging Station,Rajasthan,Gajraula,"Highway King Behror, NH 8, 3 Kms from behror towards delhi, Behror, Rajasthan 301701",27.9145,76.3146,12.0
+51,Suket Cafe DC Charging Station Sundar Nagar,Himachal Pradesh,Gajraula,"Suket Cafe, Pungh, National Highway 21, Sundar Nagar, Himachal Pradesh 175018",31.5153,76.8765,12.0
+52,McDonald Gajraula DC Charging Station,Uttar Pradesh,Gajraula,"McDonald Gajraula, NH9-24 Salarpur, Dist, Gajraula, Uttar Pradesh 244235",28.8382,78.2764,12.0
+53,Rani Bagh Resort DC Charging Station,Rajasthan,Beawar Khas,"Rani Bagh Resort, N.H.8, By Pass Ajmer Road, Beawar, Rajasthan 305901",26.125,74.3459,12.0
+54,Mke Rental Circle Station,Karnataka,Bengaluru,"Mke Rental Private Limited, NH4, Tumkur Road, next to Himalaya Drugs, Makali, Karnataka 560016",13.067,77.45,12.0
+55,Waterwoods Lodge & Resort AC Charging Station,Karnataka,Metikuppe,"19, Karapura, N.Belthur Post Office, HD Kote Taluk, Nagarhole National Park, Karnataka 571114",11.9377,76.2655,12.0
+56,Kohinoor Altissimo Residential Tower,Maharashtra,Mumbai,"Kohinoor Altissimo Residential Tower, Kohinoor Altissimo, Kasaravadi, Dadar, Mumbai, Maharashtra 400028",19.0246,72.8402,12.0
+57,Hotel Pramila DC Charging Station Haridwar,Uttarakhand,Haridwar,"Hotel Pramila, Near Vishwakarma Ghat, NH-58,Delhi Haridwar ByPass, Road, Haridwar, Uttarakhand 249407, Phone No 9310843937",29.9324,78.1423,12.0
+58,P G Regency Resort Charging Station,Maharashtra,Mahad,"PG Regency,Govind Garden,103/1B, Plot no.4, Mumbai Goa HighWay, Mahad-Raigad, Mahad, Maharashtra 402301 Ph no. 7039892236",18.0855,73.4309,12.0
+59,Suket Cafe AC Charging Station Sundar Nagar,Himachal Pradesh,Bengaluru,"Suket Cafe, Pungh, National Highway 21, Sundar Nagar, Himachal Pradesh 175018",31.5153,76.8765,12.0
+60,The Forum Fiza Mall AC Charging Station Mangalore,Karnataka,Thane,"Basement parking (B1), The Forum Fiza Mall, Mangaladevi Temple Road, Pandeshwar, Mangalore - 575001",12.8576,74.8383,12.0
+61,MSHSD Gojer Service Charging Station,Karnataka,Bengaluru,"Bettadasanapura, Bengaluru, Karnataka 560100",12.8427,77.64,12.0
+62,Evershine Mall Charging Station,Maharashtra,Mumbai,"Chincholi Bunder Road, New Link Rd, Malad West, Mumbai, Maharashtra 400064",19.1798,72.8361,12.0
+63,HP Loyal Pump and Pantry Fuel Charging Station,Telangana,Secunderabad,"42-601, SP NAGAR, ECIL Main Rd, SSS Tower, MJ Colony, Moula Ali, Secunderabad, Telangana 500040",17.4677,78.5641,12.0
+64,Hotel Reddison Square Katra AC Charging Station,Delhi,New Delhi,"Hotel Reddison Square, near shrine board central office, Katra, Jammu and Kashmir 182301, Phone No 9310843937",32.9867,74.9238,12.0
+65,Hotel Mount View International AC Charging Station,Delhi,New Delhi,"Hount Mount View International, Jammu Rd, Vaishnodevi, Katra, Jammu and Kashmir 182301",32.9918,74.9306,12.0
+66,Hotel Dolphin AC Charging Station,Delhi,New Delhi,"Hotel Dolphin, Railway Rd, Katra, Jammu and Kashmir 182301",32.9892,74.9289,12.0
+67,"DMIPL EV Charging Station, Ludhiana",Punjab,Natt,"Dalbir Makkar India Pvt. Ltd., Ludhiana-Malerkotla Road, Opp. J K Resort, Rania, Ludhiana - 141122 (Punjab), Phone no 9814215411, 9316916147",30.8219,75.8668,12.0
+68,Z Charging Station,Gujarat,Vadodara,"Sai Vihar, Abbas Tyabji Rd, Jayesh Colony, Fatehgunj, Vadodara, Gujarat 390002",22.3213,73.1881,12.0
+69,VEEV Brookfields,Tamil Nadu,Coimbatore,"67-71, Dr Krishnasamy Mudaliyar Rd, Ram Nagar, Coimbatore, Tamil Nadu 641001",11.0096,76.9589,12.0
+70,Lake Pleasant Cottage Charging Station,Uttarakhand,Bhimtal,"Naukuchiyatal Bhimtal, Near GD Goenka School 263136 - UK",29.3237,79.5921,12.0
+71,Nandavan DC Charging Station Nagoan,Maharashtra,Nagaon,"Nandavan, Mahajan Wadi, Near Bhimeshwar Mandir, At Post Nagaon, Taluka Alibag, Dist. Raigarh, Pin 402204, Phone no Kedar Bane, +919923724004, Prashant Mahajan - +919619174428",18.6184,72.9004,12.0
+72,Uniworld Garden Charging Station,Haryana,Gurugram,"Plot No 1025, 2nd Floor, C block , sector 47, Haryana 122008",28.4273,77.0389,12.0
+73,Unnati Social Foundation,Maharashtra,Pimpri-Chinchwad,"Unnati Social Foundation Jarvari Society, Opposite PK International School, Pimple Saudagar, Pune",18.5948,73.7975,12.0
+74,"HP PETROL PUMP - SAI PETROLEUM,MUMBAI",Maharashtra,Bengaluru,"Village Katai gao, Kalyan - Shilphata Rd, Dombivli East, Mumbai, Maharashtra 421203",19.1709,73.0819,12.0
+75,"ShriSamarth DC Charging Station, Beed",Maharashtra,Bengaluru,"EV Charging Station, Near Mancott Jining Gevrai Road, NH 61, Phule Pimpalgaon, Maharashtra 431142",19.1779,76.168,12.0
+76,CNV Enterprises - HP Petrol Pump,Karnataka,Bengaluru,"No 65/20,Nallurahalli Siddapura main road,Nallurahalli main rd., Whitefield, Bengaluru,Karnataka-560066.",12.9653,77.7331,12.0
+77,Unity Mall Charging Station Vasai,Maharashtra,Vasai-Virar,"Unity Mall, Stella Road, next to Big Bazzar, Bhabola, Vasai West, Maharashtra 401201",19.3593,72.8123,12.0
+78,Advant IT Park DC Charging Station Noida,Maharashtra,Greater Noida,"Advant IT Park, Plot No. 7, Noida-Greater Noida Expy, Sector 142, Noida, Uttar Pradesh 201305",28.5007,77.4102,12.0
+79,Trimurtys Ariana AC Charging Station,Rajasthan,Jaipur,"Trimurtys Ariana, Khasara No 211-213, Sector 30, Ramnagaria, Tehsil, Sanganer, JDA Colony, Jagatpura, Jaipur, Rajasthan 302017",26.8312,75.8663,12.0
+80,Nandi Park Apartments,Karnataka,Bengaluru,"Nandi Park Apartments Gottigere, Bengaluru, Bangalo Karnataka, Indiare, Bangalore, Karnu0101taka",12.8585,77.593,12.0
+81,Crowne Plaza Jaipur,Rajasthan,Jaipur,"Plot No SP 1, Sitapura Industrial Area, Tonk Road, Jaipur, Rajasthan, 302022",26.7797,75.8282,12.0
+82,Pendse Garage AC Charging Station,Maharashtra,Nashik,"Pendse Garage, At post diveagar tal Shriwardhan dist raigad 402404 Phone: 9423837934",18.1655,72.9929,12.0
+83,Hans Resort DC Charging Station Rewari,Karnataka,Nashik,"Hans Resort, 91 Milestone, Delhi-Jaipur Highway, near Kasola Chowk, Rewari, Haryana 123401",28.1254,76.6368,12.0
+84,Saviruchi Veg DC Charging Station Mysore,Karnataka,Nashik,"Saviruchi Veg, Sri Venkateshwara Arcade, Malavalli, Karnataka 571430",12.3847,77.0532,12.0
+85,ElectriVA Test Station,Delhi,New Delhi,"3409/1, 3rd Floor, Desh Bandhu Gupta Rd, Karol Bagh, New Delhi-110005",28.6539,77.1905,12.0
+86,Sarode Motors Ac EV Charging Station Nashik,Maharashtra,Nashik,"Sarode Motors | Joy eBike, Shop No.01, Beside of Hotel Happy Foods, Sarode Motors, nearby Balbharati, Lekha Nagar, Nashik, Maharashtra 422010",19.9758,73.776,12.0
+87,The Nile AdPod,Haryana,Gurgaon,"The Nile, Sohna, Gurgaon - Delhi Expy, Rosewood City, Ghasola, Sector 49, Gurugram, Haryana 122018",28.4113,77.051,12.0
+88,Hotel Daulat Nikol Fast Charging Station,Maharashtra,Nashik,"Hotel Daulat Food Mall, Mumbai Agra Highway, Shirwade (Vani) Tal: Niphad, Dist: Nashik",20.2137,74.041,12.0
+89,New Udaan Bhawan AdPod 1,Haryana,Gurgaon,Indira Gandhi International Airport,28.553,77.0944,12.0
+90,New Udaan Bhawan AdPod 2,Haryana,Gurgaon,Indira Gandhi International Airport,28.5537,77.0943,12.0
+91,TDPL EV Charging Station 1,Rajasthan,Jaipur,,26.9159,75.723,12.0
+92,Hotel The Executive Inn AC Charging Station,Maharashtra,Shirdi,,19.7592,74.4763,12.0
+93,Hotel Bliss County DC Charging Station,Maharashtra,Dhule,,20.8292,74.7485,12.0
+94,Savoy Suites Manesar,Haryana,Gurugram,,28.3664,76.9436,12.0
+95,MV EV DC Charging Station,Maharashtra,Dahanu,,19.9883,72.7488,12.0
+96,Jamoliwala AC Charging Station,Uttarakhand,Dehradun,,78.0654,30.3886,12.0
+97,TDPL EV Charging Station 2,Rajasthan,Jaipur,,26.8807,75.6143,12.0
+98,Bhajan Singh Da Dhabha DC Charging Station,Maharashtra,Talegaon Dabhade,,18.7005,73.6933,12.0
+99,Hotel Prabhat Palace DC Charging Station,Jammu and Kashmir,Katra,,32.9899,74.9255,12.0
+100,TSREDCO Test Charging Station,Telangana,HYDERBAD,,17.4123,78.4598,12.0

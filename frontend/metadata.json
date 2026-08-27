@@ -1,0 +1,6 @@
+{
+  "name": "EVConnect",
+  "description": "Smart EV charging station network in India, trip planner, slot booking, and station owner admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
